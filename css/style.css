@@ -1913,6 +1913,37 @@ em,
   color: var(--muted);
 }
 
+/* Links do Google Maps e do Instagram de cada especialista */
+.specialist-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+  list-style: none;
+}
+
+.specialist-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.88rem;
+  color: var(--rose-dark);
+  transition: color 0.3s var(--ease), transform 0.3s var(--ease);
+}
+
+.specialist-links a:hover {
+  color: var(--heading);
+  transform: translateX(3px);
+}
+
+.specialist-links svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
 .specialist .tags-cloud {
   margin-top: 1.75rem;
 }
@@ -2017,6 +2048,10 @@ em,
   transform: scaleX(0);
 }
 
+.rating-bars .bar .w-100 {
+  width: 100%;
+}
+
 .rating-bars .bar .w-88 {
   width: 88%;
 }
@@ -2092,6 +2127,21 @@ em,
   height: 54px;
   border-radius: 50%;
   object-fit: cover;
+}
+
+/* Inicial da cliente no lugar da foto (avaliações reais do Google) */
+.person-initial {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background: var(--gold-grad);
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-style: italic;
+  color: var(--on-gold);
 }
 
 .person strong {

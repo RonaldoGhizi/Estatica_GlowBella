@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.glowbella.com.br/sitemap.xml
+Sitemap: https://www.clinicglowbella.com.br/sitemap.xml
